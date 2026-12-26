@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"tierduel","version":"1.0.0","name":"TierDuel","environment":"client",
+ "entrypoints":{"client":["tierduel.TierDuel"]},
+ "depends":{"minecraft":"1.21.4","fabricloader":">=0.16.0","fabric-api":"*","java":">=21"}}
